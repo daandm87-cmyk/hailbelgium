@@ -42,8 +42,8 @@ Plotted from **1 cm**, with visual breaks on the operational thresholds
 
 - **Manual (the button):** Actions → "Belgium hail map" → **Run workflow**.
   Leave the date blank for today, or type a `YYYY-MM-DD` to backfill.
-- **Automatic:** it also runs every day at 06:00 UTC (00Z GFS f015 is ready
-  well before then).
+- There is no automatic run: it only runs when you press the button. The 00Z GFS
+  f015 it uses is ready from about 05-06 UTC.
 
 ## Viewing the map on your phone
 

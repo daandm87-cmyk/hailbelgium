@@ -1,7 +1,7 @@
 name: Belgium hail map
 
-# Run it from your phone with the "Run workflow" button (workflow_dispatch),
-# and automatically every morning once the 00Z GFS run has finished.
+# Manual only: run it with the "Run workflow" button (GitHub or the Command Center).
+# No schedule on purpose: it's a manual task.
 on:
   workflow_dispatch:        # manual trigger (the button)
     inputs:
@@ -9,8 +9,6 @@ on:
         description: "GFS run date YYYY-MM-DD (blank = today UTC)"
         required: false
         default: ""
-  schedule:
-    - cron: "0 6 * * *"     # 06:00 UTC daily; 00Z GFS f015 is out well before this
 
 permissions:
   contents: write           # needed to commit output/latest.png back to the repo
